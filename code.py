@@ -66,7 +66,7 @@ def ask_question(question):
 
 
 with gr.Blocks() as demo:
-    gr.Markdown("# 📘 PDF RAG Chatbot")
+    gr.Markdown("PDF RAG Chatbot")
 
     file = gr.File(label="Upload PDF")
     btn1 = gr.Button("Process PDF")
